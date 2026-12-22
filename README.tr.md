@@ -16,10 +16,23 @@ Fırat Üniversitesi Adli Bilişim Mühendisliği'nde okuyorum. Uzay araçların
 
 ### Güvenlik
 
-| Proje | Bildirdiğim açık | Önem | Düzeltilen sürüm |
-|---|---|---|---|
-| [Karakeep](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-qh82-x2c9-f2x7) | Her kullanıcı bütün dosyaları ve veritabanını silebiliyordu | Yüksek, 8.1 | 0.35.0 |
-| [Mealie](https://github.com/mealie-recipes/mealie/security/advisories/GHSA-j9x8-cw6m-x8q8) | Tarifler, alt tarifler üzerinden başka gruplara sızıyordu | Orta, 6.5 | 3.31.0 |
+Özel olarak bildirdiğim, düzeltilmiş ve herkese açıklanmış açıklar.
+
+| Proje | Yıldız | Bildirdiğim açık | Önem | Düzeltilen sürüm |
+|---|---|---|---|---|
+| [WGDashboard](https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x) | <img src="https://img.shields.io/github/stars/WGDashboard/WGDashboard?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Parola sıfırlama kodu tahmin edilerek istemci hesapları ele geçirilebiliyordu * | Kritik | 4.3.5 |
+| [Alerta](https://github.com/alerta/alerta/security/advisories/GHSA-p386-v34x-pg9w) | <img src="https://img.shields.io/github/stars/alerta/alerta?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Her kullanıcı başkasının API anahtarlarını alıp yönetici olabiliyordu | Yüksek, 8.8 | 9.1.2 |
+| [Alerta](https://github.com/alerta/alerta/security/advisories/GHSA-3j6p-82h2-7v87) | <img src="https://img.shields.io/github/stars/alerta/alerta?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Müşteriler birbirinin uyarılarını okuyup değiştirebiliyor ve silebiliyordu * | Yüksek, 8.3 | 9.1.2 |
+| [Alerta](https://github.com/alerta/alerta/security/advisories/GHSA-359x-2985-9wrq) | <img src="https://img.shields.io/github/stars/alerta/alerta?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Parola sıfırlama bağlantıları saldırganın sunucusuna yönlendirilebiliyordu * | Yüksek, 8.1 | 9.1.2 |
+| [Karakeep](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-qh82-x2c9-f2x7) | <img src="https://img.shields.io/github/stars/karakeep-app/karakeep?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Her kullanıcı bütün dosyaları ve veritabanını silebiliyordu | Yüksek, 8.1 | 0.35.0 |
+| [libopenapi-validator](https://github.com/pb33f/libopenapi-validator/security/advisories/GHSA-jqw8-43g9-626f) | <img src="https://img.shields.io/github/stars/pb33f/libopenapi-validator?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | İstekler, ulaştıkları rotanın güvenlik kurallarını atlayabiliyordu | Yüksek, 7.4 | 0.16.3 |
+| [Mealie](https://github.com/mealie-recipes/mealie/security/advisories/GHSA-j9x8-cw6m-x8q8) | <img src="https://img.shields.io/github/stars/mealie-recipes/mealie?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Tarifler, alt tarifler üzerinden başka gruplara sızıyordu | Orta, 6.5 | 3.31.0 |
+| [Uptime Kuma](https://github.com/louislam/uptime-kuma/security/advisories/GHSA-86ch-2247-gr56) | <img src="https://img.shields.io/github/stars/louislam/uptime-kuma?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Sahte Host başlığı, önbellekteki RSS akışını zehirleyebiliyordu | Orta, 4.3 | 2.5.9 |
+| [Forgejo](https://codeberg.org/forgejo/forgejo/pulls/15534) | <img src="https://img.shields.io/gitea/stars/forgejo/forgejo?gitea_url=https%3A%2F%2Fcodeberg.org&style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Tek repoyla sınırlı erişim anahtarı, diğer gizli repoların bilgilerini okuyabiliyordu | – | 17.0.3 |
+| [ntfy](https://github.com/binwiederhier/ntfy/releases/tag/v2.35.0) | <img src="https://img.shields.io/github/stars/binwiederhier/ntfy?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Anonim kullanıcılar yazmaya kapalı bir konuya mesaj gönderebiliyordu | – | 2.35.0 |
+| [BookStack](https://github.com/BookStackApp/BookStack/releases/tag/v26.09.3) | <img src="https://img.shields.io/github/stars/BookStackApp/BookStack?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Ek dosya yükleme, gizli sayfaların var olup olmadığını ele veriyordu | – | 26.09.3 |
+
+<sub>\* Başka araştırmacılar da bildirdi, krediyi paylaşıyoruz. Çizgi, projenin açığı düzeltip adımı andığını ama puan yayımlamadığını gösterir. Bakımcıların hâlâ incelediği bildirimler burada yer almaz.</sub>
 
 ### Açık kaynak
 

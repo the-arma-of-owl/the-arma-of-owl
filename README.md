@@ -18,10 +18,23 @@ I study Digital Forensics Engineering at Fırat University in Elazığ, Türkiye
 
 ### Security
 
-| Project | What I reported | Severity | Fixed in |
-|---|---|---|---|
-| [Karakeep](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-qh82-x2c9-f2x7) | Any user could delete every file and the database | High, 8.1 | 0.35.0 |
-| [Mealie](https://github.com/mealie-recipes/mealie/security/advisories/GHSA-j9x8-cw6m-x8q8) | Recipes leaked across groups through sub-recipes | Medium, 6.5 | 3.31.0 |
+Vulnerabilities I reported privately, now fixed and public.
+
+| Project | Stars | What I reported | Severity | Fixed in |
+|---|---|---|---|---|
+| [WGDashboard](https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x) | <img src="https://img.shields.io/github/stars/WGDashboard/WGDashboard?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Client accounts could be taken over by guessing the password-reset code * | Critical | 4.3.5 |
+| [Alerta](https://github.com/alerta/alerta/security/advisories/GHSA-p386-v34x-pg9w) | <img src="https://img.shields.io/github/stars/alerta/alerta?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Any user could get another user's API keys and become admin | High, 8.8 | 9.1.2 |
+| [Alerta](https://github.com/alerta/alerta/security/advisories/GHSA-3j6p-82h2-7v87) | <img src="https://img.shields.io/github/stars/alerta/alerta?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Customers could read, change and delete each other's alerts * | High, 8.3 | 9.1.2 |
+| [Alerta](https://github.com/alerta/alerta/security/advisories/GHSA-359x-2985-9wrq) | <img src="https://img.shields.io/github/stars/alerta/alerta?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Password-reset links could be pointed at an attacker's server * | High, 8.1 | 9.1.2 |
+| [Karakeep](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-qh82-x2c9-f2x7) | <img src="https://img.shields.io/github/stars/karakeep-app/karakeep?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Any user could delete every file and the database | High, 8.1 | 0.35.0 |
+| [libopenapi-validator](https://github.com/pb33f/libopenapi-validator/security/advisories/GHSA-jqw8-43g9-626f) | <img src="https://img.shields.io/github/stars/pb33f/libopenapi-validator?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Requests could skip the security rules of the route they reach | High, 7.4 | 0.16.3 |
+| [Mealie](https://github.com/mealie-recipes/mealie/security/advisories/GHSA-j9x8-cw6m-x8q8) | <img src="https://img.shields.io/github/stars/mealie-recipes/mealie?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Recipes leaked across groups through sub-recipes | Medium, 6.5 | 3.31.0 |
+| [Uptime Kuma](https://github.com/louislam/uptime-kuma/security/advisories/GHSA-86ch-2247-gr56) | <img src="https://img.shields.io/github/stars/louislam/uptime-kuma?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | A forged Host header could poison the cached RSS feed | Medium, 4.3 | 2.5.9 |
+| [Forgejo](https://codeberg.org/forgejo/forgejo/pulls/15534) | <img src="https://img.shields.io/gitea/stars/forgejo/forgejo?gitea_url=https%3A%2F%2Fcodeberg.org&style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Tokens limited to one repository could read the metadata of other private ones | – | 17.0.3 |
+| [ntfy](https://github.com/binwiederhier/ntfy/releases/tag/v2.35.0) | <img src="https://img.shields.io/github/stars/binwiederhier/ntfy?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Anonymous users could post to a write-protected topic | – | 2.35.0 |
+| [BookStack](https://github.com/BookStackApp/BookStack/releases/tag/v26.09.3) | <img src="https://img.shields.io/github/stars/BookStackApp/BookStack?style=flat-square&label=%E2%98%85&labelColor=161b22&color=30363d" alt="stars"> | Attachment uploads revealed whether hidden pages exist | – | 26.09.3 |
+
+<sub>\* Other researchers reported it too, and we share the credit. A dash means the project fixed it and credited me without publishing a score. Reports still with maintainers are not listed.</sub>
 
 ### Open source
 
