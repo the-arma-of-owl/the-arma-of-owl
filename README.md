@@ -4,6 +4,8 @@ I study Digital Forensics Engineering at Fırat University in Elazığ, Türkiye
 
 [efe.im](https://efe.im) · [LinkedIn](https://www.linkedin.com/in/efe-cam) · [ORCID](https://orcid.org/0009-0003-2488-1287) · [PGP](https://efe.im/pgp.asc) · [Türkçe](README.tr.md)
 
+<sub>PGP fingerprint: <code>E5AC 8BA1 5CA6 2547 C719 B6B2 CA18 F952 D2BB 2198</code></sub>
+
 <img src="https://komarev.com/ghpvc/?username=the-arma-of-owl&label=profile%20views&color=0c0b0a&style=flat-square" alt="Profile view counter">
 
 ### Research
