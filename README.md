@@ -2,7 +2,7 @@
 
 I study Digital Forensics Engineering at Fırat University in Elazığ, Türkiye. I work on spacecraft security, report bugs in open-source software, and build tools you can run today.
 
-[efe.im](https://efe.im) · [LinkedIn](https://www.linkedin.com/in/efe-cam) · [ORCID](https://orcid.org/0009-0003-2488-1287) · [Türkçe](README.tr.md)
+[efe.im](https://efe.im) · [LinkedIn](https://www.linkedin.com/in/efe-cam) · [ORCID](https://orcid.org/0009-0003-2488-1287) · [PGP](https://efe.im/pgp.asc) · [Türkçe](README.tr.md)
 
 <img src="https://komarev.com/ghpvc/?username=the-arma-of-owl&label=profile%20views&color=0c0b0a&style=flat-square" alt="Profile view counter">
 

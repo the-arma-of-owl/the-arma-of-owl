@@ -2,7 +2,7 @@
 
 Fırat Üniversitesi Adli Bilişim Mühendisliği'nde okuyorum. Uzay araçlarının güvenliği üzerine çalışıyor, açık kaynak yazılımlardaki açıkları bildiriyor ve hemen kullanabileceğiniz araçlar yazıyorum.
 
-[efe.im](https://efe.im) · [LinkedIn](https://www.linkedin.com/in/efe-cam) · [ORCID](https://orcid.org/0009-0003-2488-1287) · [English](README.md)
+[efe.im](https://efe.im) · [LinkedIn](https://www.linkedin.com/in/efe-cam) · [ORCID](https://orcid.org/0009-0003-2488-1287) · [PGP](https://efe.im/pgp.asc) · [English](README.md)
 
 ### Araştırma
 
